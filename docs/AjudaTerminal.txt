@@ -2,8 +2,11 @@
 ssh sabrina315@194.61.238.119
 senha:56#########
 site:https://sabrina315.devlook.xyz/
-sql: https://sql.devlook.yzx
 
+Site SQL professor
+sql: https://mysql.devlook.xyz
+usuario: sabrina315
+senha: 315!@#
 =================TOKEN SENAI E GIT COMMIT PELO TERMINAL=============================
 
 ------>  Token no github>profile>settings>developerSettings>Tokens classic
