@@ -2,6 +2,7 @@
 ssh sabrina315@194.61.238.119
 senha:56#########
 site:https://sabrina315.devlook.xyz/
+sql: https://sql.devlook.yzx
 
 =================TOKEN SENAI E GIT COMMIT PELO TERMINAL=============================
 
