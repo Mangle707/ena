@@ -1,0 +1,31 @@
+Banco de dados no laravel(Conteudo novo)
+
+  
+* oque é o .env = é onde esta todos os dados do seu projeto sao arquivos que ficam seguros   dentro da hospedagem(dentro do computador) .env nunca vai ser salvo no github.
+
+Para conectar no bando de dados com normal php = PDO
+*No laravel e assim que ficaria
+
+<?php
+use Illuminate\Support\Facades\DB;
+
+// CRUD para lidar com os registros da tabela
+$produtos0 = DB::select("SELECT * FROM produtos WHERE preco > 100");  //selecionar dado da tabela produtos
+
+$produtos1 = DB::selectOne("SELECT * FROM produtos WHERE id = ? AND nome = ?", [$id,$nome]);
+
+$produtos2 = DB::insert("INSERT INTO produtos (id, nome, preco) VALUES (?, ?, ?)",
+[$id, $nome, $preco]);  //inserir um novo dado
+
+$produtos3 = DB::update("UPDATE");   //atualizar
+
+$produtos4 = DB::delete("DELETE");  //deletar
+// statement para lidar com a TABELA
+$geral = DB::statement("ALTER TABLE | CREATE TABLE | DROP TABLE");
+
+_________________________________________________________________________________________________________
+CRIAR UMA TABELA POR COMANDO NO POWERSHELL - Esse comando so cria na vps
+
+php artisan make:migration create_produtos_table
+_________________________________________________________________________________________________________
+No selectOne a variavel nao pode estar dentro do comanto precisa estar fora usando aquele ponto de interrogaçao depois do id para ninguem de fora conseguir fazer alteraçoes no banco.
